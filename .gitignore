@@ -1,0 +1,9 @@
+# Ignore all log files but keep the logs folder
+logs/**
+!logs/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
